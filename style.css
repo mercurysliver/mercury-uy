@@ -1,0 +1,535 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1a2a3a;
+    background: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: #0a2f6c;
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, #eef4ff 0%, #d9e6f5 100%);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #0a2f6c;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+    color: #2c3e4e;
+}
+
+.btn {
+    display: inline-block;
+    background: #0a2f6c;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.1s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0e3d8a;
+    transform: scale(1.02);
+}
+
+/* Features grid */
+.features {
+    padding: 4rem 0;
+}
+
+.feature-grid {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    flex: 1;
+    background: #f8fafc;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    margin-bottom: 0.75rem;
+    color: #0a2f6c;
+}
+
+/* Page headers */
+.page-header {
+    padding: 2rem 0 1rem;
+    border-bottom: 3px solid #0a2f6c;
+    margin-bottom: 2rem;
+}
+
+.page-header h2 {
+    font-size: 2rem;
+    color: #0a2f6c;
+}
+
+/* Content sections */
+.content-section {
+    margin-bottom: 2rem;
+}
+
+.content-section h3 {
+    color: #0a2f6c;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.content-section ul {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+/* Team grid */
+.team-section {
+    margin: 3rem 0;
+}
+
+.team-grid {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.team-card {
+    background: #f1f5f9;
+    padding: 1rem;
+    border-radius: 8px;
+    min-width: 150px;
+    text-align: center;
+}
+
+/* Contact page grid */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin: 2rem 0;
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+/* Form styling */
+.contact-form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form-section label {
+    font-weight: 600;
+    margin-bottom: -0.5rem;
+}
+
+.contact-form-section input,
+.contact-form-section textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact-form-section button {
+    margin-top: 0.5rem;
+    width: fit-content;
+}
+
+.form-note {
+    font-size: 0.85rem;
+    color: #5a6e7c;
+    margin-top: 0.5rem;
+}
+
+/* Contact info blocks */
+.info-block {
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.info-block strong {
+    color: #0a2f6c;
+}
+
+.info-block a {
+    color: #1e3a8a;
+    text-decoration: none;
+}
+
+.info-block a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background: #1e2a3a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+/* Banner WhatsApp links */
+.banner-wa {
+    color: #ffd700;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.banner-wa:hover {
+    text-decoration: underline;
+}
+/* WhatsApp links styling */
+.whatsapp-link {
+    background: #25D366;
+    color: white !important;
+    padding: 8px 15px;
+    border-radius: 25px;
+    display: inline-block;
+    margin: 5px 0;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.whatsapp-link:hover {
+    background: #128C7E;
+    transform: scale(1.02);
+}
+
+.info-block small {
+    display: block;
+    margin-top: 5px;
+    color: #666;
+    font-size: 0.8rem;
+}
+/* Navigation WhatsApp group */
+.nav-wa-group {
+    display: inline-flex;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+.nav-whatsapp {
+    background: #25D366;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.nav-whatsapp:hover {
+    background: #128C7E;
+    transform: translateY(-2px);
+}
+
+.nav-whatsapp img {
+    width: 16px;
+    height: 16px;
+    filter: brightness(0) invert(1);
+}
+
+/* Hero buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.btn-wa {
+    background: #25D366;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-wa:hover {
+    background: #128C7E;
+    transform: scale(1.02);
+}
+
+/* Feature card WhatsApp links */
+.feature-wa {
+    display: inline-block;
+    margin-top: 12px;
+    color: #25D366;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.feature-wa:hover {
+    text-decoration: underline;
+}
+
+/* WhatsApp CTA section */
+.wa-cta-section {
+    margin: 3rem 0;
+}
+
+.wa-cta-card {
+    background: linear-gradient(135deg, #075E54 0%, #128C7E 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.wa-cta-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.wa-cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.wa-cta-btn {
+    background: white;
+    color: #075E54;
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.wa-cta-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Footer grid */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.footer-grid a {
+    color: #94a3b8;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.footer-grid a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid #334155;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .hero-buttons, .wa-cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .nav-wa-group {
+        margin-top: 10px;
+    }
+}
+/* Inline WhatsApp links (About page) */
+.inline-wa {
+    background: #f0f8f0;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    border-left: 4px solid #25D366;
+}
+
+.inline-wa-link {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 0 10px 10px 0;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.inline-wa-link:hover {
+    background: #128C7E;
+    transform: translateY(-2px);
+}
+
+/* Team WhatsApp links */
+.team-wa {
+    color: #25D366;
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+
+.team-wa:hover {
+    text-decoration: underline;
+}
+
+/* Contact page specific */
+.wa-highlight {
+    background: linear-gradient(135deg, #f0fff0 0%, #e6ffe6 100%);
+    border: 2px solid #25D366;
+}
+
+.whatsapp-link-large {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 8px 0;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.whatsapp-link-large:hover {
+    background: #128C7E;
+    transform: scale(1.02);
+}
+
+/* Urgent section */
+.urgent-wa-section {
+    margin: 3rem 0;
+}
+
+.urgent-wa-card {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.urgent-wa-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.urgent-wa-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.urgent-wa-btn {
+    background: white;
+    color: #ee5a24;
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.urgent-wa-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}

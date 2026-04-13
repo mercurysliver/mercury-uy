@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Mercury – Uruguay</title>
+    <meta name="description" content="Contact Mercury in Uruguay via WhatsApp, phone, or email.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+        
+        function trackWhatsApp(number, country, location) {
+            gtag('event', 'whatsapp_click', {
+                'event_category': 'Contact',
+                'event_label': number,
+                'value': country,
+                'location': location
+            });
+        }
+    </script>
+</head>
+<body>
+    <!-- Country banner -->
+    <div class="country-banner">
+        🌍 Serving <strong>Uruguay</strong> | 
+        <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="banner-wa" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'banner')">📱 WhatsApp Kenya</a> | 
+        <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="banner-wa" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'banner')">📱 WhatsApp SA</a>
+    </div>
+
+    <!-- HEADER: Navigation bar with WhatsApp -->
+    <header>
+        <div class="container">
+            <h1>☿ Mercury</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <div class="nav-wa-group">
+                    <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="nav-whatsapp" target="_blank" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'nav-header')">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA"> Kenya
+                    </a>
+                    <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="nav-whatsapp" target="_blank" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'nav-header')">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA"> South Africa
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Page header -->
+            <section class="page-header">
+                <h2>Contact Mercury Uruguay</h2>
+                <p>We're here to help. Choose your preferred way to reach us.</p>
+            </section>
+
+            <div class="contact-grid">
+                <!-- LEFT COLUMN: Contact Form -->
+                <section class="contact-form-section">
+                    <h3>📧 Send us a message</h3>
+                    <form action="https://formspree.io/f/xqapwzvl" method="POST">
+                        <label for="name">Full name *</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">Email address *</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="phone">Phone number (WhatsApp)</label>
+                        <input type="tel" id="phone" name="phone">
+
+                        <label for="country">Country</label>
+                        <input type="text" id="country" name="country" value="Uruguay" readonly>
+
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <button type="submit" class="btn">Send message</button>
+                    </form>
+                    <p class="form-note">We'll reply within 24 hours via WhatsApp or email.</p>
+                </section>
+
+                <!-- RIGHT COLUMN: Contact Info -->
+                <section class="contact-info-section">
+                    <h3>📱 WhatsApp / Call us</h3>
+                    
+                    <div class="info-block wa-highlight">
+                        <strong>💬 WhatsApp Business (Fastest Response)</strong><br>
+                        <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20I%27m%20contacting%20from%20Uruguay" class="whatsapp-link-large" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'contact-page')">
+                            🇰🇪 +254 787 864 326 (Kenya)
+                        </a><br>
+                        <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20I%27m%20contacting%20from%20Uruguay" class="whatsapp-link-large" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'contact-page')">
+                            🇿🇦 +27 68 218 4906 (South Africa)
+                        </a><br>
+                        <small>Click to chat instantly → Response within 2 hours</small>
+                    </div>
+                    
+                    <div class="info-block">
+                        <strong>✉️ Email</strong><br>
+                        <a href="mailto:mercury@global.com">mercury@global.com</a><br>
+                        <small>For formal inquiries and documentation</small>
+                    </div>
+                    
+                    <div class="info-block">
+                        <strong>🌐 Social media</strong><br>
+                        Twitter: @Mercury_Global<br>
+                        LinkedIn: /company/mercury-global<br>
+                        Facebook: /MercuryGlobal
+                    </div>
+                    
+                    <div class="info-block">
+                        <strong>🏢 Office hours</strong><br>
+                        Monday - Friday: 8am - 6pm (Uruguay time)<br>
+                        Saturday: 9am - 1pm<br>
+                        Sunday: Closed
+                    </div>
+                </section>
+            </div>
+
+            <!-- BODY SECTION: Emergency/Urgent WhatsApp CTA -->
+            <section class="urgent-wa-section">
+                <div class="urgent-wa-card">
+                    <h3>🚨 Urgent inquiry?</h3>
+                    <p>WhatsApp us for immediate assistance in Uruguay</p>
+                    <div class="urgent-wa-buttons">
+                        <a href="https://wa.me/254787864326?text=URGENT%20-%20Uruguay%20-%20" class="urgent-wa-btn" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'urgent-section')">
+                            ⚡ Kenya Office (Urgent)
+                        </a>
+                        <a href="https://wa.me/27682184906?text=URGENT%20-%20Uruguay%20-%20" class="urgent-wa-btn" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'urgent-section')">
+                            ⚡ South Africa Office (Urgent)
+                        </a>
+                    </div>
+                    <small>Mark your message as "URGENT" for priority handling</small>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER: WhatsApp links -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Mercury Uruguay</h4>
+                    <p>Local support for Uruguay</p>
+                </div>
+                <div>
+                    <h4>WhatsApp Us</h4>
+                    <a href="https://wa.me/254787864326" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'footer')">🇰🇪 Kenya: +254 787 864 326</a><br>
+                    <a href="https://wa.me/27682184906" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'footer')">🇿🇦 SA: +27 68 218 4906</a>
+                </div>
+                <div>
+                    <h4>Quick links</h4>
+                    <a href="index.html">Home</a><br>
+                    <a href="about.html">About</a><br>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <p class="copyright">© 2026 Mercury Uruguay. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING WIDGET: Persistent WhatsApp button -->
+    <div class="whatsapp-float">
+        <div class="whatsapp-float-btn" id="whatsappToggleBtn">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+            <span>Chat with us</span>
+        </div>
+        <div class="whatsapp-float-options" id="whatsappOptions">
+            <div class="whatsapp-header">
+                <strong>Mercury Uruguay</strong>
+                <button id="closeWhatsApp" class="close-btn">×</button>
+            </div>
+            <div class="whatsapp-body">
+                <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="whatsapp-option" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'floating')">
+                    🇰🇪 Kenya Office
+                </a>
+                <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="whatsapp-option" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'floating')">
+                    🇿🇦 South Africa Office
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Toggle floating widget
+    const toggleBtn = document.getElementById('whatsappToggleBtn');
+    const optionsPanel = document.getElementById('whatsappOptions');
+    const closeBtn = document.getElementById('closeWhatsApp');
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => optionsPanel.classList.toggle('active'));
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => optionsPanel.classList.remove('active'));
+        }
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.whatsapp-float') && optionsPanel.classList.contains('active')) {
+                optionsPanel.classList.remove('active');
+            }
+        });
+    }
+    </script>
+</body>
+</html>

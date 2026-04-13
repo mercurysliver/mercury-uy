@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercury – Uruguay | Home</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+        
+        function trackWhatsApp(number, country, location) {
+            gtag('event', 'whatsapp_click', {
+                'event_category': 'Contact',
+                'event_label': number,
+                'value': country,
+                'location': location
+            });
+        }
+    </script>
+</head>
+<body>
+    <!-- Country banner -->
+    <div class="country-banner">
+        🌍 Serving <strong>Uruguay</strong> | 
+        <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="banner-wa" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'banner')">📱 WhatsApp Kenya</a> | 
+        <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="banner-wa" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'banner')">📱 WhatsApp SA</a>
+    </div>
+
+    <!-- HEADER: Navigation bar with WhatsApp -->
+    <header>
+        <div class="container">
+            <h1>☿ Mercury</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <div class="nav-wa-group">
+                    <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="nav-whatsapp" target="_blank" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'nav-header')">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA"> Kenya
+                    </a>
+                    <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="nav-whatsapp" target="_blank" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'nav-header')">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA"> South Africa
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- BODY SECTION 1: Hero with WhatsApp CTA -->
+        <section class="hero">
+            <div class="container">
+                <h2>Fast. Reliable. Global.</h2>
+                <p>Mercury delivers cutting‑edge solutions right here in <strong>Uruguay</strong>.</p>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn">Contact form</a>
+                    <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="btn-wa" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'hero-section')">
+                        📱 WhatsApp Kenya
+                    </a>
+                    <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="btn-wa" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'hero-section')">
+                        📱 WhatsApp SA
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BODY SECTION 2: Features -->
+        <section class="features">
+            <div class="container">
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>⚡ Speed</h3>
+                        <p>Lightning‑fast response times in Uruguay.</p>
+                        <a href="https://wa.me/254787864326" class="feature-wa" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'features')">Ask on WhatsApp →</a>
+                    </div>
+                    <div class="feature-card">
+                        <h3>🌍 Local expertise</h3>
+                        <p>We understand Uruguay's market.</p>
+                        <a href="https://wa.me/27682184906" class="feature-wa" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'features')">Ask on WhatsApp →</a>
+                    </div>
+                    <div class="feature-card">
+                        <h3>🔒 Trust</h3>
+                        <p>Secure and transparent.</p>
+                        <a href="https://wa.me/254787864326" class="feature-wa" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'features')">Chat now →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BODY SECTION 3: Dedicated WhatsApp CTA -->
+        <section class="wa-cta-section">
+            <div class="container">
+                <div class="wa-cta-card">
+                    <h3>💬 Prefer WhatsApp?</h3>
+                    <p>Get instant answers from our team in Uruguay</p>
+                    <div class="wa-cta-buttons">
+                        <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20I%20need%20help%20in%20Uruguay" class="wa-cta-btn" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'cta-section')">
+                            🇰🇪 +254 787 864 326
+                        </a>
+                        <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20I%20need%20help%20in%20Uruguay" class="wa-cta-btn" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'cta-section')">
+                            🇿🇦 +27 68 218 4906
+                        </a>
+                    </div>
+                    <small>Response within 2 hours</small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER: WhatsApp links -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Mercury Uruguay</h4>
+                    <p>Local support for Uruguay</p>
+                </div>
+                <div>
+                    <h4>WhatsApp Us</h4>
+                    <a href="https://wa.me/254787864326" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'footer')">🇰🇪 Kenya: +254 787 864 326</a><br>
+                    <a href="https://wa.me/27682184906" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'footer')">🇿🇦 SA: +27 68 218 4906</a>
+                </div>
+                <div>
+                    <h4>Quick links</h4>
+                    <a href="index.html">Home</a><br>
+                    <a href="about.html">About</a><br>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <p class="copyright">© 2026 Mercury Uruguay. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING WIDGET: Persistent WhatsApp button -->
+    <div class="whatsapp-float">
+        <div class="whatsapp-float-btn" id="whatsappToggleBtn">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+            <span>Chat with us</span>
+        </div>
+        <div class="whatsapp-float-options" id="whatsappOptions">
+            <div class="whatsapp-header">
+                <strong>Mercury Uruguay</strong>
+                <button id="closeWhatsApp" class="close-btn">×</button>
+            </div>
+            <div class="whatsapp-body">
+                <a href="https://wa.me/254787864326?text=Hello%20Mercury%20-%20Uruguay" class="whatsapp-option" onclick="trackWhatsApp('+254787864326', 'Uruguay', 'floating')">
+                    🇰🇪 Kenya Office
+                </a>
+                <a href="https://wa.me/27682184906?text=Hello%20Mercury%20-%20Uruguay" class="whatsapp-option" onclick="trackWhatsApp('+27682184906', 'Uruguay', 'floating')">
+                    🇿🇦 South Africa Office
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Toggle floating widget
+    const toggleBtn = document.getElementById('whatsappToggleBtn');
+    const optionsPanel = document.getElementById('whatsappOptions');
+    const closeBtn = document.getElementById('closeWhatsApp');
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => optionsPanel.classList.toggle('active'));
+        closeBtn.addEventListener('click', () => optionsPanel.classList.remove('active'));
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.whatsapp-float') && optionsPanel.classList.contains('active')) {
+                optionsPanel.classList.remove('active');
+            }
+        });
+    }
+    </script>
+</body>
+</html>
+
+
